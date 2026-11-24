@@ -1,6 +1,7 @@
 from datetime import datetime, timezone
 from motor.motor_asyncio import AsyncIOMotorClient
 from .config import settings
+from .applog import audit
 
 client = AsyncIOMotorClient(
     host=settings.MONGO_HOST, port=settings.MONGO_PORT,
@@ -21,3 +22,4 @@ async def init_indexes():
 
 async def log_event(kind: str, data: dict):
     await db.security_events.insert_one({"kind": kind, "ts": now(), "data": data})
+    audit(kind, data)
