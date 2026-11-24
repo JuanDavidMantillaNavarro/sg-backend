@@ -261,13 +261,13 @@ span.warning{
 			<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 				<path fill-rule="evenodd" clip-rule="evenodd" d="M14.6087 2H12.6957C12.5996 2 12.5217 1.92539 12.5217 1.83334V0.666672C12.5217 0.298482 12.2103 5.02085e-06 11.8261 5.02085e-06C11.4419 5.02085e-06 11.1304 0.298482 11.1304 0.666672V3.83334C11.1304 4.10948 10.8968 4.33334 10.6087 4.33334C10.3205 4.33334 10.087 4.10948 10.087 3.83334V2.33334C10.087 2.14924 9.93123 2 9.73913 2H5.3913C5.29553 2.00001 5.21777 1.92579 5.21739 1.834V0.666672V0.666667C5.21739 0.298477 4.90594 0 4.52174 0C4.13754 0 3.82609 0.298477 3.82609 0.666667C3.82609 0.66667 3.82609 0.666673 3.82609 0.666677V3.83334C3.82609 4.10949 3.5925 4.33334 3.30435 4.33334C3.0162 4.33334 2.78261 4.10949 2.78261 3.83334V2.33334C2.78261 2.14924 2.62688 2 2.43478 2H1.3913C0.622908 2 0 2.59696 0 3.33334V14.6667H0C-1.16024e-07 15.403 0.622908 16 1.3913 16H14.6087C15.3771 16 16 15.403 16 14.6667V3.33334C16 2.59696 15.3771 2 14.6087 2V2ZM14.2608 14.6667H1.73905C1.54695 14.6667 1.39123 14.5174 1.39123 14.3333V6.33333V6.33334C1.39123 6.14924 1.54695 6 1.73905 6H14.2608C14.4529 6 14.6086 6.14924 14.6086 6.33334V14.3333C14.6086 14.5174 14.4529 14.6667 14.2608 14.6667Z" fill="#272727"/>
 			</svg>
-			<span>November 23 2026, 21:15:58 pm (-05-0500)</span>
+			<span>November 23 2026, 23:20:21 pm (-05-0500)</span>
 		</p>
 			<div id="result-summary">
     <span class="badge critical critical-bg">C</span>
     <span class="critical">0</span>
     <span class="badge high high-bg">H</span>
-    <span class="high">5</span>
+    <span class="high">10</span>
     <span class="badge medium medium-bg">M</span>
     <span class="medium">0</span>
     <span class="badge low low-bg">L</span>
@@ -289,8 +289,8 @@ span.warning{
             </span>
           </div>
 
-          <p class="filename">Filename: app/rooms.py:60</p>
-          <div class="term-container"><span class="term-fgi95"> 60     role = </span><span class="term-fg35">random.choice([&quot;detective&quot;, &quot;impostor&quot;])</span></div>
+          <p class="filename">Filename: app/rooms.py:47</p>
+          <div class="term-container"><span class="term-fgi95"> 47     t = &quot;&quot;.join(c.translate(QUITAR_TILDE) if </span><span class="term-fg35">random.random()</span><span class="term-fgi95"> &lt; 0.85 else c for c in t)</span></div>
         </summary>
 				<div class="description"><h4>Description</h2>
 
@@ -324,8 +324,8 @@ span.warning{
             </span>
           </div>
 
-          <p class="filename">Filename: app/rooms.py:83</p>
-          <div class="term-container"><span class="term-fgi95"> 83     kinds = [&quot;ai&quot;, &quot;ai&quot;, &quot;human&quot;]; </span><span class="term-fg35">random.shuffle(kinds)</span></div>
+          <p class="filename">Filename: app/rooms.py:49</p>
+          <div class="term-container"><span class="term-fgi95"> 49     if </span><span class="term-fg35">random.random()</span><span class="term-fgi95"> &lt; 0.85:</span></div>
         </summary>
 				<div class="description"><h4>Description</h2>
 
@@ -359,8 +359,8 @@ span.warning{
             </span>
           </div>
 
-          <p class="filename">Filename: app/rooms.py:177</p>
-          <div class="term-container"><span class="term-fgi95"> 177     await asyncio.sleep(</span><span class="term-fg35">random.uniform(2, 6)</span><span class="term-fgi95">)   # retraso aleatorio: no delata a la IA por velocidad</span></div>
+          <p class="filename">Filename: app/rooms.py:52</p>
+          <div class="term-container"><span class="term-fgi95"> 52     if </span><span class="term-fg35">random.random()</span><span class="term-fgi95"> &lt; 0.7:</span></div>
         </summary>
 				<div class="description"><h4>Description</h2>
 
@@ -394,8 +394,8 @@ span.warning{
             </span>
           </div>
 
-          <p class="filename">Filename: app/rooms.py:190</p>
-          <div class="term-container"><span class="term-fgi95"> 190         text = </span><span class="term-fg35">random.choice(FALLBACKS)</span></div>
+          <p class="filename">Filename: app/rooms.py:55</p>
+          <div class="term-container"><span class="term-fgi95"> 55     if </span><span class="term-fg35">random.random()</span><span class="term-fgi95"> &lt; 0.15:</span></div>
         </summary>
 				<div class="description"><h4>Description</h2>
 
@@ -429,8 +429,183 @@ span.warning{
             </span>
           </div>
 
-          <p class="filename">Filename: app/rooms.py:193</p>
-          <div class="term-container"><span class="term-fgi95"> 193         text = </span><span class="term-fg35">random.choice(FALLBACKS)</span></div>
+          <p class="filename">Filename: app/rooms.py:62</p>
+          <div class="term-container"><span class="term-fgi95"> 62     cps = </span><span class="term-fg35">random.uniform(3.0, 6.0)</span><span class="term-fgi95">        # ~40 a 70 palabras por minuto</span></div>
+        </summary>
+				<div class="description"><h4>Description</h2>
+
+<p>The <code>random</code> module in Python generates pseudorandom numbers that are not secure for cryptographic purposes. These numbers can be predicted if the seed is known, posing a risk to the security of applications that use them for generating secrets, tokens, or other security-sensitive elements.</p>
+
+<h4>Remediations</h2>
+
+<ul>
+<li><strong>Do</strong> use <code>secrets</code> instead of <code>random</code> for generating random numbers in contexts where security is crucial. This ensures the randomness is cryptographically secure and unpredictable.</li>
+<li><strong>Do not</strong> use <code>random</code> for generating random numbers in cryptographic applications, including but not limited to key generation, authentication tokens, or security challenges.</li>
+<li><strong>Do not</strong> initialize <code>random</code> with predictable seeds, such as timestamps or other easily guessable values, if it is required to use <code>random</code>.</li>
+</ul>
+
+<h4>References</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/secrets.html">secrets module documentation</a></li>
+</ul>
+</div>
+			</details>
+		
+			<details class="finding" open>
+        <summary>
+          <div class="head">
+            <h3 class="high">
+              <span>Usage of weak Pseudo-Random Number Generator (PRNG)</span>
+              <span class="badge high high-bg">high</span>
+            </h3>
+            <span class="cwe">
+              <strong>Rule ID:</strong> python_lang_weak_random&nbsp;&nbsp;<strong>CWE:</strong> CWE 327&nbsp;&nbsp;<strong>Fingerprint:</strong> 9e08e97f6b31792dbeb07dfa65833c35_5
+            </span>
+          </div>
+
+          <p class="filename">Filename: app/rooms.py:63</p>
+          <div class="term-container"><span class="term-fgi95"> 63     pausa = </span><span class="term-fg35">random.uniform(1.0, 2.5)</span><span class="term-fgi95">      # tiempo de leer y pensar</span></div>
+        </summary>
+				<div class="description"><h4>Description</h2>
+
+<p>The <code>random</code> module in Python generates pseudorandom numbers that are not secure for cryptographic purposes. These numbers can be predicted if the seed is known, posing a risk to the security of applications that use them for generating secrets, tokens, or other security-sensitive elements.</p>
+
+<h4>Remediations</h2>
+
+<ul>
+<li><strong>Do</strong> use <code>secrets</code> instead of <code>random</code> for generating random numbers in contexts where security is crucial. This ensures the randomness is cryptographically secure and unpredictable.</li>
+<li><strong>Do not</strong> use <code>random</code> for generating random numbers in cryptographic applications, including but not limited to key generation, authentication tokens, or security challenges.</li>
+<li><strong>Do not</strong> initialize <code>random</code> with predictable seeds, such as timestamps or other easily guessable values, if it is required to use <code>random</code>.</li>
+</ul>
+
+<h4>References</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/secrets.html">secrets module documentation</a></li>
+</ul>
+</div>
+			</details>
+		
+			<details class="finding" open>
+        <summary>
+          <div class="head">
+            <h3 class="high">
+              <span>Usage of weak Pseudo-Random Number Generator (PRNG)</span>
+              <span class="badge high high-bg">high</span>
+            </h3>
+            <span class="cwe">
+              <strong>Rule ID:</strong> python_lang_weak_random&nbsp;&nbsp;<strong>CWE:</strong> CWE 327&nbsp;&nbsp;<strong>Fingerprint:</strong> 9e08e97f6b31792dbeb07dfa65833c35_6
+            </span>
+          </div>
+
+          <p class="filename">Filename: app/rooms.py:102</p>
+          <div class="term-container"><span class="term-fgi95"> 102     role = </span><span class="term-fg35">random.choice([&quot;detective&quot;, &quot;impostor&quot;])</span></div>
+        </summary>
+				<div class="description"><h4>Description</h2>
+
+<p>The <code>random</code> module in Python generates pseudorandom numbers that are not secure for cryptographic purposes. These numbers can be predicted if the seed is known, posing a risk to the security of applications that use them for generating secrets, tokens, or other security-sensitive elements.</p>
+
+<h4>Remediations</h2>
+
+<ul>
+<li><strong>Do</strong> use <code>secrets</code> instead of <code>random</code> for generating random numbers in contexts where security is crucial. This ensures the randomness is cryptographically secure and unpredictable.</li>
+<li><strong>Do not</strong> use <code>random</code> for generating random numbers in cryptographic applications, including but not limited to key generation, authentication tokens, or security challenges.</li>
+<li><strong>Do not</strong> initialize <code>random</code> with predictable seeds, such as timestamps or other easily guessable values, if it is required to use <code>random</code>.</li>
+</ul>
+
+<h4>References</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/secrets.html">secrets module documentation</a></li>
+</ul>
+</div>
+			</details>
+		
+			<details class="finding" open>
+        <summary>
+          <div class="head">
+            <h3 class="high">
+              <span>Usage of weak Pseudo-Random Number Generator (PRNG)</span>
+              <span class="badge high high-bg">high</span>
+            </h3>
+            <span class="cwe">
+              <strong>Rule ID:</strong> python_lang_weak_random&nbsp;&nbsp;<strong>CWE:</strong> CWE 327&nbsp;&nbsp;<strong>Fingerprint:</strong> 9e08e97f6b31792dbeb07dfa65833c35_7
+            </span>
+          </div>
+
+          <p class="filename">Filename: app/rooms.py:126</p>
+          <div class="term-container"><span class="term-fgi95"> 126     kinds = [&quot;ai&quot;, &quot;ai&quot;, &quot;human&quot;]; </span><span class="term-fg35">random.shuffle(kinds)</span></div>
+        </summary>
+				<div class="description"><h4>Description</h2>
+
+<p>The <code>random</code> module in Python generates pseudorandom numbers that are not secure for cryptographic purposes. These numbers can be predicted if the seed is known, posing a risk to the security of applications that use them for generating secrets, tokens, or other security-sensitive elements.</p>
+
+<h4>Remediations</h2>
+
+<ul>
+<li><strong>Do</strong> use <code>secrets</code> instead of <code>random</code> for generating random numbers in contexts where security is crucial. This ensures the randomness is cryptographically secure and unpredictable.</li>
+<li><strong>Do not</strong> use <code>random</code> for generating random numbers in cryptographic applications, including but not limited to key generation, authentication tokens, or security challenges.</li>
+<li><strong>Do not</strong> initialize <code>random</code> with predictable seeds, such as timestamps or other easily guessable values, if it is required to use <code>random</code>.</li>
+</ul>
+
+<h4>References</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/secrets.html">secrets module documentation</a></li>
+</ul>
+</div>
+			</details>
+		
+			<details class="finding" open>
+        <summary>
+          <div class="head">
+            <h3 class="high">
+              <span>Usage of weak Pseudo-Random Number Generator (PRNG)</span>
+              <span class="badge high high-bg">high</span>
+            </h3>
+            <span class="cwe">
+              <strong>Rule ID:</strong> python_lang_weak_random&nbsp;&nbsp;<strong>CWE:</strong> CWE 327&nbsp;&nbsp;<strong>Fingerprint:</strong> 9e08e97f6b31792dbeb07dfa65833c35_8
+            </span>
+          </div>
+
+          <p class="filename">Filename: app/rooms.py:237</p>
+          <div class="term-container"><span class="term-fgi95"> 237         text = </span><span class="term-fg35">random.choice(FALLBACKS)</span></div>
+        </summary>
+				<div class="description"><h4>Description</h2>
+
+<p>The <code>random</code> module in Python generates pseudorandom numbers that are not secure for cryptographic purposes. These numbers can be predicted if the seed is known, posing a risk to the security of applications that use them for generating secrets, tokens, or other security-sensitive elements.</p>
+
+<h4>Remediations</h2>
+
+<ul>
+<li><strong>Do</strong> use <code>secrets</code> instead of <code>random</code> for generating random numbers in contexts where security is crucial. This ensures the randomness is cryptographically secure and unpredictable.</li>
+<li><strong>Do not</strong> use <code>random</code> for generating random numbers in cryptographic applications, including but not limited to key generation, authentication tokens, or security challenges.</li>
+<li><strong>Do not</strong> initialize <code>random</code> with predictable seeds, such as timestamps or other easily guessable values, if it is required to use <code>random</code>.</li>
+</ul>
+
+<h4>References</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/secrets.html">secrets module documentation</a></li>
+</ul>
+</div>
+			</details>
+		
+			<details class="finding" open>
+        <summary>
+          <div class="head">
+            <h3 class="high">
+              <span>Usage of weak Pseudo-Random Number Generator (PRNG)</span>
+              <span class="badge high high-bg">high</span>
+            </h3>
+            <span class="cwe">
+              <strong>Rule ID:</strong> python_lang_weak_random&nbsp;&nbsp;<strong>CWE:</strong> CWE 327&nbsp;&nbsp;<strong>Fingerprint:</strong> 9e08e97f6b31792dbeb07dfa65833c35_9
+            </span>
+          </div>
+
+          <p class="filename">Filename: app/rooms.py:240</p>
+          <div class="term-container"><span class="term-fgi95"> 240         text = </span><span class="term-fg35">random.choice(FALLBACKS)</span></div>
         </summary>
 				<div class="description"><h4>Description</h2>
 
