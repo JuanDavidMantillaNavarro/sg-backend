@@ -13,6 +13,8 @@ def now():
     return datetime.now(timezone.utc)
 
 async def init_indexes():
+    await db.login_attempts.create_index("expires_at", expireAfterSeconds=0)
+    await db.login_attempts.create_index("key")
     await db.users.create_index("username", unique=True)
     await db.rooms.create_index("code", unique=True)
     await db.rooms.create_index("expires_at", expireAfterSeconds=0)
