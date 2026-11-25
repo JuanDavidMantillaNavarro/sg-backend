@@ -8,6 +8,7 @@ from pymongo.errors import DuplicateKeyError
 from .config import settings
 from .db import db, log_event, now
 from .security import current_user
+rng = random.SystemRandom()   # CSPRNG del sistema operativo
 
 router = APIRouter(prefix="/rooms", tags=["rooms"])
 ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
@@ -44,23 +45,23 @@ def humanizar(t: str) -> str:
     """Hace el texto menos 'perfecto': casi siempre sin tildes y con puntuación descuidada,
     pero no siempre, para que se vea natural."""
     # Tildes: cada vocal acentuada se quita con 85 % de probabilidad (a veces se escapa alguna)
-    t = "".join(c.translate(QUITAR_TILDE) if random.random() < 0.85 else c for c in t)
+    t = "".join(c.translate(QUITAR_TILDE) if rng.random() < 0.85 else c for c in t)
     # Signos de apertura: se omiten en la mayoría de los mensajes
-    if random.random() < 0.85:
+    if rng.random() < 0.85:
         t = t.replace("¿", "").replace("¡", "")
     # Punto final: casi siempre se omite
-    if random.random() < 0.7:
+    if rng.random() < 0.7:
         t = t.rstrip(".")
     # Signo de cierre: a veces se omite
-    if random.random() < 0.15:
+    if rng.random() < 0.15:
         t = t.rstrip("?!")
     return t.strip()
 
 
 def typing_delay(text: str) -> float:
     """Segundos que tardaría una persona en teclear ese texto."""
-    cps = random.uniform(3.0, 6.0)        # ~40 a 70 palabras por minuto
-    pausa = random.uniform(1.0, 2.5)      # tiempo de leer y pensar
+    cps = rng.uniform(3.0, 6.0)        # ~40 a 70 palabras por minuto
+    pausa = rng.uniform(1.0, 2.5)      # tiempo de leer y pensar
     return min(pausa + len(text) / cps, 20.0)
 
 
@@ -99,7 +100,7 @@ async def add_msg(code, channel, sender, text, uid=None):
 # ---------- crear / unirse ----------
 @router.post("", status_code=201)
 async def create_room(u=Depends(current_user)):
-    role = random.choice(["detective", "impostor"])
+    role = rng.choice(["detective", "impostor"])
     for _ in range(5):
         code = new_code()
         try:
@@ -123,7 +124,7 @@ async def join(code: str, u=Depends(current_user)):
         return {"ok": True}
     first_role = room["players"][0]["role"]
     my_role = "impostor" if first_role == "detective" else "detective"
-    kinds = ["ai", "ai", "human"]; random.shuffle(kinds)
+    kinds = ["ai", "ai", "human"]; rng.shuffle(kinds)
     channels = [{"id": i, "kind": k} for i, k in zip("ABC", kinds)]
     start = now() + timedelta(seconds=settings.START_DELAY)
     debate_end = start + timedelta(seconds=settings.DEBATE_SECONDS)
@@ -234,10 +235,10 @@ async def ai_reply(code: str, channel: str):
             text = clean(r.json()["message"]["content"])
     except Exception:
         await log_event("ollama_error", {"room": code})
-        text = random.choice(FALLBACKS)
+        text = rng.choice(FALLBACKS)
     if not text or LEAK.search(text):
         await log_event("output_filtered", {"room": code})
-        text = random.choice(FALLBACKS)
+        text = rng.choice(FALLBACKS)
 
     text = humanizar(text)[:300]
 
