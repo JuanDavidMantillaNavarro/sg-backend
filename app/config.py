@@ -14,5 +14,5 @@ class Settings(BaseSettings):
     START_DELAY: int = 6
     DEBATE_SECONDS: int = 300
     VOTE_SECONDS: int = 20
-
+    TRUSTED_PROXIES: str = ""
 settings = Settings()
