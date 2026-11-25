@@ -1,0 +1,4 @@
+Name      Version ID              Fix Versions
+--------- ------- --------------- ------------
+dnspython 2.8.0   CVE-2026-114605 2.9.0
+dnspython 2.8.0   CVE-2026-128089 2.9.2
